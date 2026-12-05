@@ -12,6 +12,11 @@ Denna sida innehåller användnings- och supportinformation med kontaktuppgifter
 
 [Läs Användarmanual](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_manual_Swe)   &nbsp;&nbsp;  [( Ladda ner PDF )](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_manual_Swe.pdf)
 
+**Integritetspolicy för Key2Voice**  
+[Läs integritetspolicyn](https://per-ake-olsson.github.io/Support/Key2Voice/Win/Swe/downloads/Key2Voice_integritetspolicy_Swe)  
+[Ladda ner integritetspolicyn som PDF](https://per-ake-olsson.github.io/Support/Key2Voice/Win/Swe/downloads/Key2Voice_integritetspolicy_Swe.pdf)
+
+
 
 ---
 
