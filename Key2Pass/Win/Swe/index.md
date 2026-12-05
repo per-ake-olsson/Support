@@ -15,9 +15,9 @@ Beskriver inställningar, tal till text, transkriptioner, synkronisering och sä
 [Ladda ner användarmanualen som PDF](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_manual_Swe.pdf)
 
 
-**Integritetspolicy för Key2Voice**  
-[Läs integritetspolicyn](https://per-ake-olsson.github.io/Support/Key2Voice/Win/Swe/downloads/Key2Voice_integritetspolicy_Swe)  
-[Ladda ner integritetspolicyn som PDF](https://per-ake-olsson.github.io/Support/Key2Voice/Win/Swe/downloads/Key2Voice_integritetspolicy_Swe.pdf)
+**Integritetspolicy för Key2Pass**  
+[Läs integritetspolicyn](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_integritetspolicy_Swe)  
+[Ladda ner integritetspolicyn som PDF](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_integritetspolicy_Swe.pdf)
 
 #### Testdata och instruktioner för testare
 Ladda ner testdatabas och testunderlag via zip:en som du når via länken nedan. Öppna zip:en och spara båda filerna på lämplig plats. Därifrån kan du importera databasen till Key2Pass appen, via huvudfönstret som du öppnar via högerklick på Key2Pass tray-ikon. Testdata är endast avsedda för testning och ska inte användas i produktionsmiljö. Test och återkoppling önskas avseende funktionalitet och användbarhet.
