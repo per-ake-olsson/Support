@@ -10,7 +10,7 @@ Denna sida innehåller användnings- och supportinformation med kontaktuppgifter
 ### Dokumentation
 
 **Användarmanual för Key2Pass för Windows**  
-Beskriver inställningar, tal till text, transkriptioner, synkronisering och säkerhetskopiering.  
+Beskriver inställningar, aliashantering, lösenordsgenerering, synkronisering, säkerhetskopiering och återställning.  
 [Läs användarmanualen](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_manual_Swe)  
 [Ladda ner användarmanualen som PDF](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_manual_Swe.pdf)
 
