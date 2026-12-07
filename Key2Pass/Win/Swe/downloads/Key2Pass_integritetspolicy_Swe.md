@@ -1,21 +1,26 @@
 # Integritetspolicy för Key2Pass Windows
 
-**1. Övergripande systembeskrivning**  
-Key2Pass består av en Windows‑applikation där du skapar alias och genererar en krypterad databas, samt en iOS‑app som kan importera denna databas för att generera identiska lösenord, associerat till ett alias. Du exporterar databasen från Windows‑versionen till en fil som du själv överför till din iOS‑enhet och importerar i appen. Överföringen sker manuellt – Key2Pass samlar inte in några personuppgifter och skickar ingen information till externa servrar.
+Denna kompletterande integritetsinformation beskriver **Key2Pass-specifik hantering av lösenord, alias, inloggnings-ID och lokalt lagrade uppgifter**. Eureka Consulting AB:s generella personuppgiftspolicy beskriver bland annat hur personuppgifter hanteras vid kontakt och support, vilka rättigheter du har och hur du kontaktar oss i integritetsfrågor.
 
-**2. Vilka uppgifter lagras i appen**  
-Appen lagrar endast de alias du skapar samt den krypterade databasen med dessa alias och en intern master‑nyckel. Uppgifterna behandlas lokalt på respektive enhet och används enbart för lösenordsgenerering. Key2Pass samlar inte in personuppgifter, platsdata eller användningsstatistik. Key2Pass använder inga tredjeparts‑SDK:er, analysverktyg eller spårningstjänster.
+**1. Lokal lösenordsgenerering**  
+Key2Pass genererar lösenord lokalt på din enhet utifrån de alias och tillhörande uppgifter som du själv har skapat. Lösenorden genereras när du behöver dem och lagras inte som färdiga lösenord i Key2Pass-valvet. Lösenordsgenereringen kräver ingen internetanslutning eller extern molntjänst. Eureka Consulting AB samlar inte in dina alias, inloggnings-ID eller genererade lösenord genom denna funktion.
 
-**3. Kryptering och säkerhet**  
-Den exporterade databasen är krypterad (AES‑CBC/GCM med stark nyckelderivering) och kan endast öppnas med det lösenord du sätter. Vi har ingen åtkomst till innehållet. Data lagras lokalt på dina enheter tills du själv raderar databasen och avinstallerar appen.
+**2. Lokal lagring och skydd**  
+Key2Pass använder ett lokalt krypterat valv baserat på säkerhetsplattformen Key2Vault. Valvet skyddar dina alias, lösenordsbestämmande uppgifter, inloggnings-ID och andra uppgifter som behövs för programmets funktion. Programinställningar och eventuell lokal diagnostikinformation kan också lagras på enheten. De uppgifter du själv registrerar kan innehålla personuppgifter eller annan känslig information. Skydda valvets lösenfras och gör regelbundna säkerhetskopior. Eureka Consulting AB har inte tillgång till innehållet i ditt valv och kan inte återskapa en förlorad privat valvpassfras.
 
-**4. Kontakt och support**  
-När du kontaktar oss via supportsidan för att rapportera fel eller ge feedback behandlar vi de personuppgifter du lämnar (t.ex. namn, e‑postadress och meddelandetext) för att kunna hantera ditt ärende. Denna behandling följer vår generella personuppgiftspolicy.
+**3. Synkronisering och säkerhetskopiering**  
+Med Premium kan du skapa krypterade synkfiler för överföring av alias och inloggnings-ID till andra Key2Pass-installationer på Windows, iPhone och iPad. Överföringen sker manuellt och Key2Pass använder ingen central synkroniseringstjänst. Synkfingeravtrycket används för att kontrollera avsändaridentiteten vid synkimport. Både Basic och Premium kan användas för säkerhetskopiering och återställning av Windows-valvet. Du hanterar själv synkfiler, säkerhetskopior, tillhörande lösenord och lösenfraser samt hur filerna överförs, förvaras och raderas.
+
+**4. Urklipp och hantering av känsliga uppgifter**  
+När du genererar ett lösenord eller kopierar ett inloggnings-ID överförs uppgiften till Windows urklipp för att kunna klistras in i en annan applikation. Key2Pass har funktionalitet för automatisk rensning av urklipp. Windows och andra applikationer kan dock hantera kopierade uppgifter separat, exempelvis genom urklippshistorik eller synkronisering av urklipp. Du bör därför vara försiktig med sådana funktioner när du hanterar känsliga uppgifter.
 
 **5. Lagring och radering**  
-Vi sparar inga kopior av dina alias eller lösenord. Uppgifter som du skickar via supportkanalen sparas endast så länge det behövs för att hantera ditt ärende och enligt vad som anges i den generella policyn.
+Dina sparade uppgifter hanteras lokalt på din enhet. Du ansvarar själv för att hantera och vid behov radera dessa uppgifter. Avinstallation eller återställning av appens lokala data kan innebära att du förlorar tillgången till valvet. Säkerhetskopior och synkfiler som du har sparat på andra lagringsplatser behöver hanteras och raderas separat. Eureka Consulting AB förvarar inga centrala säkerhetskopior av ditt valv.
 
-**6. Länk till generell policy**  
-Mer information om hur Eureka Consulting AB behandlar personuppgifter, dina rättigheter och kontaktuppgifter till dataskyddsansvarig finns i vår fullständiga personuppgiftspolicy.
+**6. Andra tjänsters behandling av uppgifter**  
+Windows och Microsoft Store kan behandla uppgifter enligt respektive tjänsts villkor och integritetsinformation, exempelvis i samband med installation, programuppdateringar, licenskontroll och köp av Premium. Om du väljer att använda externa lagrings- eller filöverföringstjänster för dina säkerhetskopior eller synkfiler gäller även dessa tjänsters villkor och integritetsinformation.
 
-> **Generell policy:** [Personuppgiftspolicy för Eureka Consulting AB](https://www.eureka.nu/personuppgiftspolicy)
+**7. Generell personuppgiftspolicy**  
+För behandling av personuppgifter i samband med support, kontakt med Eureka Consulting AB och dina rättigheter hänvisar vi till den generella policyn:
+
+> [Personuppgiftspolicy för Eureka Consulting AB](https://www.eureka.nu/personuppgiftspolicy)
