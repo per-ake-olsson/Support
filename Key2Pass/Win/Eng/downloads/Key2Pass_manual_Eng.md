@@ -766,8 +766,8 @@ Please include the application version, Windows version and a brief description 
 
 ### Documents and links
 
-- [Key2Pass – Swedish support page for Windows](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/)
-- [Key2Pass – Swedish support page for iPhone and iPad](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/)
+- [Key2Pass – Engish support page for Windows](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Eng/)
+- [Key2Pass – English support page for iPhone and iPad](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Eng/)
 - [Key2 platform support page](https://per-ake-olsson.github.io/Support/)
 
 The Key2Pass support pages provide current user manuals, privacy policies and downloadable test material.
