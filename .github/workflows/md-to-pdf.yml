@@ -5,14 +5,14 @@ on:
     branches:
       - main
     paths:
+      # Watch all Key2Pass Markdown files
+      - 'Key2Pass/**/*.md'
       # Watch Swedish documentation markdown files
-      - 'Key2Pass/Win/Swe/downloads/**/*.md'
       - 'Key2Voice/Win/Swe/downloads/**/*.md'
       - 'Key2Voice/iOS/Swe/downloads/**/*.md'
       - 'Key2Voice/Azure/Swe/**/*.md'
       - 'Key2Voice/Test/Swe/**/*.md'
       # Watch English documentation markdown files
-      - 'Key2Pass/Win/Eng/downloads/**/*.md'
       - 'Key2Voice/Win/Eng/downloads/**/*.md'
       - 'Key2Voice/iOS/Eng/downloads/**/*.md'
       - 'Key2Voice/Azure/Eng/**/*.md'
@@ -42,8 +42,7 @@ jobs:
 
           # Keep discovery, conversion and staging scoped to the same directories.
           directories=(
-            Key2Pass/Win/Swe/downloads
-            Key2Pass/Win/Eng/downloads
+            Key2Pass
             Key2Voice/Win/Swe/downloads
             Key2Voice/Win/Eng/downloads
             Key2Voice/iOS/Swe/downloads
@@ -103,8 +102,7 @@ jobs:
         uses: EndBug/add-and-commit@v9
         with:
           add: |
-            Key2Pass/Win/Swe/downloads
-            Key2Pass/Win/Eng/downloads
+            Key2Pass
             Key2Voice/Win/Swe/downloads
             Key2Voice/Win/Eng/downloads
             Key2Voice/iOS/Swe/downloads
