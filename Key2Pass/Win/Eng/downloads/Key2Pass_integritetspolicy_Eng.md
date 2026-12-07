@@ -1,27 +1,26 @@
-#### Privacy Policy for Key2Pass for Windows
+# Privacy Policy for Key2Pass Windows
 
-**1. General system description**
+This supplementary privacy information describes **Key2Pass-specific handling of passwords, aliases, login IDs and locally stored data**. Eureka Consulting AB's general personal data policy describes, among other things, how personal data is processed in connection with contact and support, your rights, and how to contact us regarding privacy matters.
 
-Key2Pass consists of a Windows application where you create aliases and generate an encrypted database, and an iOS app that can import this database to generate identical passwords associated with an alias. You export the database from the Windows version to a file that you transfer to your iOS device yourself and import into the app. The transfer is performed manually – Key2Pass does not collect any personal data and does not send any information to external servers.
+**1. Local password generation**  
+Key2Pass generates passwords locally on your device based on the aliases and associated data you have created. Passwords are generated when you need them and are not stored as ready-to-use passwords in the Key2Pass vault. Password generation does not require an internet connection or an external cloud service. Eureka Consulting AB does not collect your aliases, login IDs or generated passwords through this function.
 
-**2. What data is stored in the app**
+**2. Local storage and protection**  
+Key2Pass uses a local encrypted vault based on the Key2Vault security platform. The vault protects your aliases, password generation parameters, login IDs and other data required for the application to function. Application settings and any local diagnostic information may also be stored on the device. The data you enter may contain personal data or other sensitive information. Protect your vault passphrase and make regular backups. Eureka Consulting AB has no access to the contents of your vault and cannot recover a lost private vault passphrase.
 
-The app stores only the aliases you create and the encrypted database containing those aliases and an internal master key. The data is processed locally on each device and is used solely for password generation. Key2Pass does not collect personal data, location data, or usage statistics. Key2Pass does not use any third-party SDKs, analytics tools, or tracking services.
+**3. Synchronization and backup**  
+With Premium, you can create encrypted sync files for transferring aliases and login IDs to other Key2Pass installations on Windows, iPhone and iPad. Transfers are performed manually, and Key2Pass does not use a central synchronization service. The sync fingerprint is used to verify the sender's identity when importing sync files. Both Basic and Premium support backup and restoration of the Windows vault. You are responsible for managing your sync files, backups, associated passwords and passphrases, and how these files are transferred, stored and deleted.
 
-**3. Encryption and security**
+**4. Clipboard and handling of sensitive data**  
+When you generate a password or copy a login ID, the data is transferred to the Windows clipboard so that it can be pasted into another application. Key2Pass provides functionality for automatically clearing the clipboard. However, Windows and other applications may handle copied data separately, for example through clipboard history or clipboard synchronization. You should therefore exercise caution when using such features to handle sensitive data.
 
-The exported database is encrypted (AES-CBC/GCM with strong key derivation) and can only be opened with the password you set. We have no access to its contents. Data is stored locally on your devices until you delete the database and uninstall the app yourself.
+**5. Storage and deletion**  
+Your stored data is managed locally on your device. You are responsible for managing and, when necessary, deleting this data. Uninstalling the application or resetting its local data may result in loss of access to your vault. Backups and sync files that you have saved in other storage locations must be managed and deleted separately. Eureka Consulting AB does not maintain any central backups of your vault.
 
-**4. Contact and support**
+**6. Data processing by other services**  
+Windows and Microsoft Store may process data in accordance with their respective terms and privacy information, for example in connection with installation, application updates, license verification and Premium purchases. If you choose to use external storage or file transfer services for your backups or sync files, the terms and privacy information of those services also apply.
 
-When you contact us via the support page to report issues or provide feedback, we process the personal data you provide (for example, your name, email address, and message text) so that we can handle your request. This processing follows our general personal data policy.
+**7. General personal data policy**  
+For information about the processing of personal data in connection with support, contact with Eureka Consulting AB and your rights, please refer to our general policy:
 
-**5. Storage and deletion**
-
-We do not store any copies of your aliases or passwords. Information that you send through the support channel is stored only for as long as necessary to handle your request and as stated in the general policy.
-
-**6. Link to general policy**
-
-More information about how Eureka Consulting AB processes personal data, your rights, and contact details for the data protection officer is available in our full personal data policy.
-
-> **General policy:** [Personal Data Policy for Eureka Consulting AB](https://www.eureka.nu/personuppgiftspolicy)
+> [Personal Data Policy for Eureka Consulting AB](https://www.eureka.nu/personuppgiftspolicy)
