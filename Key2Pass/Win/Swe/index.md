@@ -1,5 +1,6 @@
 ## **Key2Pass** - Password Generator
-Copyright 2026 Eureka Consulting AB
+Copyright 2026 Eureka Consulting AB  
+**Uppdatering pågår, dokumentation och appversioner kan tillfälligt vara i otakt**
 
 Key2Pass är ett multiplattform offlineverktyg för deterministisk lösenordsgenerering. Windows‑appen har två lägen, Basic och Premium. Startläget Basic är gratis och har begränsad funktionalitet. Genom köp i appen kan du låsa upp Premium läget och få full funktionalitet. Lösenorden lagras inte i något läge utan genereras vid behov.
 
