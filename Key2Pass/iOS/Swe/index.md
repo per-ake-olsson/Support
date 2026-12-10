@@ -40,7 +40,7 @@ Med hjälp av testunderlaget kan du kontrollera att rätt lösenord genereras f�
 Testdata är endast avsedda för testning och ska inte användas i produktionsmiljö. Test och återkoppling önskas avseende funktionalitet och användbarhet.
 
 [Ladda ner testdata och testunderlag](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/key2pass_ios_swe_test.zip)  
-[Se klipp Synkimport](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/key2pass_ios_swe_test.zip)
+[Se klipp Synkimport](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_synkimport.MP4)
 
 ---
 
