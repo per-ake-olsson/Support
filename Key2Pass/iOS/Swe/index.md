@@ -44,8 +44,9 @@ Testdata är endast avsedda för testning och ska inte användas i produktionsmi
 
 Se demo video klipp:  
 [Synkimport](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_synkimport.MP4)  
-[Inloggning via lösenordsgenerering](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_inloggning.MP4)  
-[Synkimport](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_synkimport.MP4)
+[Generera lösenord via tangentbord](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_aliasviakeyboard.MP4)  
+[Generera lösenord via listval](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_aliasviakeyboard.MP4)  
+[Inloggning via lösenordsgenerering](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_inloggning.MP4)
 
 ---
 
