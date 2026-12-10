@@ -1,5 +1,6 @@
 ## **Key2Pass** - Password Generator
-Copyright 2026 Eureka Consulting AB
+Copyright 2026 Eureka Consulting AB  
+**Uppdatering pågår, dokumentation och appversioner kan tillfälligt vara i otakt**
 
 Key2Pass för iPhone och iPad är ett offlineverktyg för deterministisk lösenordsgenerering. Appen använder alias och tillhörande uppgifter som du har skapat i Key2Pass för Windows. Du kan generera identiska lösenord på dina olika enheter och enkelt kopiera lösenord och inloggnings-ID till aktuella inloggningsfält. Lösenorden lagras inte utan genereras vid behov.
 
