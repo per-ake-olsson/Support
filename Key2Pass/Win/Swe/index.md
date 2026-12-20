@@ -31,7 +31,8 @@ Se demo video klipp:
 [Skapa nytt alias](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_nyttalias.mp4)  
 [Redigera alias](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_redigeraalias.mp4)  
 [Inställningar](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_installningar.mp4)  
-[Återställ betrodda synkavsändare (radera betrodda avsändare)](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_aterstallsynk.mp4)
+[Återställ betrodda synkavsändare (radera betrodda avsändare)](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_aterstallsynk.mp4)  
+[Om Key2Pass (uppgradering och support)](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_omkey2pass.mp4)
 
 ---
 
