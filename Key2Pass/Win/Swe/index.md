@@ -29,8 +29,8 @@ Se demo video klipp:
 [Första start (importera testdata)](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_forstastart.mp4)  
 [Testanvändning av Key2Pass](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_inloggning.mp4)  
 [Skapa nytt alias](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_nyttalias.mp4)  
+[Redigera alias](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_redigeraalias.mp4)  
 
-[Inloggning via lösenordsgenerering (fyll i användare och lösenord via Key2Pass)](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_inloggning.MP4)  
 [Inställningar](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_installningar.MP4)  
 [Återställ betrodda synkavsändare (radera betrodda avsändare)](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_synkavsandare.MP4)
 
