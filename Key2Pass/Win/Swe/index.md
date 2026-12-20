@@ -23,7 +23,15 @@ Beskriver inställningar, aliashantering, lösenordsgenerering, synkronisering, 
 #### Testdata och instruktioner för testare
 Ladda ner testdatabas och testunderlag via zip:en som du når via länken nedan. Öppna zip:en och spara båda filerna på lämplig plats. Därifrån kan du importera databasen till Key2Pass appen, via huvudfönstret som du öppnar via högerklick på Key2Pass tray-ikon. Testdata är endast avsedda för testning och ska inte användas i produktionsmiljö. Test och återkoppling önskas avseende funktionalitet och användbarhet.
 
-[Ladda ner testdatabas och testunderlag](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/key2pass_win_swe_test.zip)
+[Ladda ner testdatabas och testunderlag](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/key2pass_win_swe_test.zip) 
+
+Se demo video klipp:  
+[Synkimport (importera data från Winows)](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_synkimport.MP4)  
+[Generera lösenord via tangentbord](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_aliasviakeyboard.MP4)  
+[Generera lösenord via listval](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_aliasvialista.MP4)  
+[Inloggning via lösenordsgenerering (fyll i användare och lösenord via Key2Pass)](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_inloggning.MP4)  
+[Inställningar](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_installningar.MP4)  
+[Återställ betrodda synkavsändare (radera betrodda avsändare)](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_synkavsandare.MP4)
 
 ---
 
