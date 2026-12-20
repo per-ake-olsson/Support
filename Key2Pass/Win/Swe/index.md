@@ -27,7 +27,7 @@ Ladda ner testdatabas och testunderlag via zip:en som du når via länken nedan.
 
 Se demo video klipp:  
 [Första start (importera testdata)](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_forstastart.mp4)  
-[Testinloggning med Key2Pass](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_inloggning.mp4)  
+[Testanvändning av Key2Pass](https://per-ake-olsson.github.io/Support/Key2Pass/Win/Swe/downloads/Key2Pass_win_swe_demo_inloggning.mp4)  
 [Generera lösenord via listval](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_aliasvialista.MP4)  
 [Inloggning via lösenordsgenerering (fyll i användare och lösenord via Key2Pass)](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_inloggning.MP4)  
 [Inställningar](https://per-ake-olsson.github.io/Support/Key2Pass/iOS/Swe/downloads/Key2Pass_ios_swe_demo_installningar.MP4)  
